@@ -1,4 +1,6 @@
 # Nso Free
 Kỷ Nguyên Nso:160.191.87.200:14444:0:0
+# Nso Free
+Kỷ Nguyên Nso 22:160.191.87.200:14444:0:0
 # Máy chủ 3
 Local Host :127.0.0.1:14444:0:0
